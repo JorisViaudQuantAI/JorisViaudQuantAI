@@ -4,7 +4,7 @@
 
 I explore the intersection of quantitative finance, machine learning and artificial intelligence, with a particular interest in rigorous evaluation, financial modelling and reproducible research.
 
-[Website & Blog](https://jorisviaud.com) · [Research](https://jorisviaud.com/papers) · [Contact](mailto:joris.viaud@edu.ece.fr)
+[Website & Blog](https://jorisviaud.com) · [Google Scholar](https://scholar.google.com/citations?user=99moT50AAAAJ) · [Contact](mailto:joris.viaud@edu.ece.fr)
 
 ## Research Interests
 
